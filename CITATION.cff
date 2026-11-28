@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Nigeria House Price Analysis: Does Location Drive Price?"
+authors:
+  - family-names: "Phillip"
+    given-names: "Mayowa"
+  # TODO: add teammates (Adele Kikelomo, Chika Ikeagwuani) with their family and given names
+date-released: 2026-11-25
+repository-code: "https://github.com/YOUR-USERNAME/nigeria-house-price-analysis"
+license: MIT
