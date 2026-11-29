@@ -1,0 +1,4 @@
+model,r2_reduced,r2_full,df_added,F,p
+Raw naira: physical vs + geography (the deck's Model A vs B),0.17785832248621403,0.4763412362946001,38,74.35435692785738,0.0
+Log price: physical vs + geography,0.3080024625370992,0.9054342627793007,38,824.1188451877108,0.0
+Log price: ALL non-geographic features vs + geography (best test of H0),0.5930897244255484,0.9495492650499436,38,919.6302771894765,0.0

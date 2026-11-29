@@ -1,0 +1,7 @@
+spec,model,target_scale,test_r2,test_rmse_naira,test_mae_naira,test_median_abs_pct_error,cv_r2_log,cv_r2_std
+"Original (raw naira, 4 physical + geography)",Baseline: linear regression,naira,0.5099349984587436,112051389.85916354,60601299.36764745,101.20925969270374,,
+"Original (raw naira, 4 physical + geography)",Random Forest,naira,0.6925753306163978,88748242.43790834,32437332.611759834,26.189717137417457,,
+"Original (raw naira, 4 physical + geography)",XGBoost,naira,0.6710301377890078,91805449.2610172,34513014.71445312,32.532117915932716,,
+"Optimized (log price, all features)",Baseline: linear regression,log price (R2) / naira (errors),0.9493452231432503,82520430.16878399,29014363.498552937,20.5385183116735,0.9478514587748312,0.002471889757862598
+"Optimized (log price, all features)",Random Forest,log price (R2) / naira (errors),0.9378697974015187,84176556.02246252,29600045.494657952,23.136289021167332,0.9289767376385372,0.006469924129162395
+"Optimized (log price, all features)",XGBoost,log price (R2) / naira (errors),0.9526776865729474,79861953.55361134,27798310.34353125,20.068639374929298,0.9490757850100149,0.0036115240302319407

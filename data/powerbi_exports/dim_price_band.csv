@@ -1,0 +1,7 @@
+price_band,sort_order
+1. Under N10M,1
+2. N10M-25M,2
+3. N25M-50M,3
+4. N50M-100M,4
+5. N100M-250M,5
+6. Above N250M,6

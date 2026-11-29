@@ -1,0 +1,35 @@
+table,column,type,description
+fact_listings,listing_id,whole number,"Unique listing key: row number in the raw file (1-5,000). Primary key."
+fact_listings,state,text,Nigerian state or FCT-Abuja. Links to dim_state.
+fact_listings,location_type,text,"Urban, Semi-Urban or Rural. Links to dim_location_type."
+fact_listings,property_type,text,Housing type. Links to dim_property_type.
+fact_listings,condition,text,"Poor, Fair, Good, Excellent, New. Links to dim_condition."
+fact_listings,size_band,text,Size group for slicers. Links to dim_size_band.
+fact_listings,price_band,text,Price group for slicers. Links to dim_price_band.
+fact_listings,decade_built,text,"Decade of construction, e.g. 2010s."
+fact_listings,year_built,whole number,Year of construction. Not a sale date.
+fact_listings,property_age,whole number,2026 minus year_built (fixed reference year).
+fact_listings,bedrooms / bathrooms / parking_spaces,whole number,Counts. Parking can be 0.
+fact_listings,size_sqft,whole number,Floor area in square feet.
+fact_listings,amenity_count,whole number,Number of the 7 amenities present (0-7).
+fact_listings,borehole_water ... gated_estate,0/1,Amenity flags: 1 = has it.
+fact_listings,price_naira,decimal,Asking/sale price in naira. The target variable.
+fact_listings,annual_rent_naira,decimal,"Annual rent. DERIVED from price (r = 0.985): dashboard-only, never a predictor."
+fact_listings,price_per_sqft,decimal,"price_naira / size_sqft. Use the MEDIAN of this, not the ratio of totals."
+fact_listings,log_price,decimal,Natural log of price.
+fact_listings,is_price_floor / is_rent_floor,0/1,"1 if the value equals the dataset minimum (likely clipped): 45 prices, 402 rents."
+fact_listings,predicted_price_naira,decimal,Out-of-fold XGBoost estimate: the model never saw this listing when predicting it.
+fact_listings,prediction_error_naira / _pct,decimal,Actual minus predicted; percent of predicted.
+fact_listings,abs_pct_error,decimal,Absolute percent error.
+fact_listings,valuation_flag,text,Priced below / in line with / above model estimate (+/-30% band).
+fact_listings,is_test_set,0/1,1 if the listing was in the 20% hold-out test set.
+fact_listings,shap_geography ... shap_amenities,decimal,SHAP contribution of each feature group in LOG price units. exp(value)-1 = percent effect.
+fact_listings,shap_base_value,decimal,Average model prediction in log units. base + sum of group SHAP = log of final-model price.
+fact_listings,top_driver_up / _down (+ _pct),text/decimal,"Single feature pushing this listing's price most up / most down, and the percent effect."
+dim_state,"state, geopolitical_zone, capital_city, latitude, longitude",text/decimal,One row per state. Coordinates are approximate capital-city positions for map bubbles.
+amenity_premium,raw_premium_pct vs adjusted_premium_pct,decimal,"Median price gap with vs without the amenity (raw) and after controlling for size, state, location, type, condition (adjusted)."
+estimator_coefficients,"term_type, term_value, coefficient",text/decimal,Log-linear model terms for the DAX price estimator. Baseline levels have coefficient 0.
+forecast_series,"series_type, year_built, median_price_naira, low80/high80",text/decimal,"Actual and forecast median price by build year (vintage series, not market history)."
+model_metrics,"spec, model, test_r2, test_rmse_naira, ...",text/decimal,Original (deck) and optimized model scores. Log-scale R2 and naira R2 are not comparable.
+feature_importance / feature_group_importance,"mean_abs_shap, share_of_total_pct",decimal,"Global importance from SHAP, by feature and by group."
+stats_ttests / stats_anova / stats_chi_square / stats_partial_f,various,decimal,Hypothesis-test results (log price). p-values below 0.001 print as 0.

@@ -1,0 +1,5 @@
+feature_group,mean_abs_shap,share_of_total_pct
+Age and condition,0.13531868,4.6991496
+Amenities,0.048719466,1.6918585
+Geography,1.8965589,65.86093
+"Physical (size, rooms, type)",0.7990449,27.748066

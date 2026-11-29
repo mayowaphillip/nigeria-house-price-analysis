@@ -1,0 +1,8 @@
+amenity_key,amenity_label,sort_order
+borehole_water,Borehole Water,1
+prepaid_meter,Prepaid Meter,2
+generator_backup,Generator Backup,3
+security_post,Security Post,4
+swimming_pool,Swimming Pool,5
+gym,Gym,6
+gated_estate,Gated Estate,7
