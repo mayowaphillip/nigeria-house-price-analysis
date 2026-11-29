@@ -4,10 +4,10 @@
 
 A Python analysis and Power BI dashboard on 5,000 Nigerian house listings. We test whether **where** a house is changes its price beyond what the house itself explains, build a model that estimates price, and explain what drives it.
 
-> Built by **Team A** (Mayowa Phillip, Adele Kikelomo, Chika Ikeagwuani) for the 3MTT x WESonline Mentorship Program, November 2026. Mentor: **[Mentor's name]**.
+> Built by **Team A** (Mayowa Phillip, Adele Kikelomo, Chika Ikeagwuani) for the 3MTT x WESonline Mentorship Program, November 2026. Mentor: **[Ikechukwu Osuya]**.
 
 ## The problem
-Prices range from N0.5M to N2.04B. Buyers and sellers cannot easily tell whether a price is fair, or how much of it comes from size and condition versus location. Planners lack evidence on where housing is most expensive.
+The Nigeria real estate section is plague with opaque and inconsistent pricing system. The property pricing is of high volumes, high variance and high stakes. Buyers and sellers cannot easily tell whether a price is fair, or how much of it comes from size and condition versus location. Planners lack evidence on where housing is most expensive. Businesses cannot price, value and invest in Nigeria real estate with confidence rather it is a guesswork.
 
 ## Key findings
 <!-- Update these numbers from your own notebook run. -->
