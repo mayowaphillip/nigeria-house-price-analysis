@@ -1,12 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this project, please cite it as below."
-title: "Nigeria House Price Analysis: Does Location Drive Price?"
+title: "Nigeria House Price Prediction Analysis: Does Location Drive Price?"
 authors:
   - family-names: "Phillip"
     given-names: "Mayowa"
-  # Teammate
-  - family-names: "Adele", "Ikeagwuani" 
-    given-names: "Kikelomo", "Chika"
+  - family-names: "Adele"
+    given-names: "Kikelomo"
+  - family-names: "Ikeagwuani" 
+    given-names: "Chika"
 date-released: 2026-11-25
 repository-code: "https://github.com/mayowaphillip/nigeria-house-price-analysis"
 license: MIT
