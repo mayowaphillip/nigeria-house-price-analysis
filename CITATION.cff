@@ -4,7 +4,9 @@ title: "Nigeria House Price Analysis: Does Location Drive Price?"
 authors:
   - family-names: "Phillip"
     given-names: "Mayowa"
-  # TODO: add teammates (Adele Kikelomo, Chika Ikeagwuani) with their family and given names
+  # Teammate
+  - family-names: "Adele", "Ikeagwuani" 
+    given-names: "Kikelomo", "Chika"
 date-released: 2026-11-25
-repository-code: "https://github.com/YOUR-USERNAME/nigeria-house-price-analysis"
+repository-code: "https://github.com/mayowaphillip/nigeria-house-price-analysis"
 license: MIT
